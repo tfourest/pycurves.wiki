@@ -249,28 +249,8 @@ IFrame(plot_fn, width=600, height=400)
 
 
 [my_first_pgf_curve_.pdf](https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf)
+![my_first_pgf_curve_](https://user-images.githubusercontent.com/68946959/214621054-f717ea63-fddd-46c8-a764-9bcac76dbdef.png)
 
-
-<iframe
-    width="600"
-    height="400"
-    src="https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf"
-    frameborder="0"
-    allowfullscreen
-></iframe>
-
-
-
-
- <!-- <iframe src="https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf" width="100%" height="100px"> -->
-
-<object data="https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf" 
-                width="800" 
-                height="500"> 
-        </object>
-
-
-<p>Click to open the PDF file "./data/my_first_pgf_curve_.pdf" <a href="./data/my_first_pgf_curve_.pdf">example</a>.</p>
 
 
 ### Customizing a multiple curves latex graph 
@@ -345,18 +325,9 @@ IFrame(plot_fn, width=600, height=400)
 ```
 
 
+![my_second_pgf_curve_](https://user-images.githubusercontent.com/68946959/214621264-4dd89ab9-6800-4167-b2a5-5c48a6b10874.png)
 
-
-
-<iframe
-    width="600"
-    height="400"
-    src="./data/my_second_pgf_curve_.pdf"
-    frameborder="0"
-    allowfullscreen
-></iframe>
-
-
+<img src="[uploads/a10f4cdb548655af655a12bb574a2377/step_0000.png](https://user-images.githubusercontent.com/68946959/214621264-4dd89ab9-6800-4167-b2a5-5c48a6b10874.png)" alt="step_0000" width="600" height="400"> 
 
 
 ### Some usefull options 
