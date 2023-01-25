@@ -246,6 +246,7 @@ IFrame(plot_fn, width=600, height=400)
 
 
 
+[my_first_pgf_curve_.pdf](https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf)
 
 
 <iframe
