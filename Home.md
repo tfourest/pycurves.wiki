@@ -13,7 +13,7 @@ print(sys.path)
     ['Z:\\Softs\\Python\\Global\\Jupyter Notebook', 'C:\\Anaconda3\\envs\\candy_env\\python38.zip', 'C:\\Anaconda3\\envs\\candy_env\\DLLs', 'C:\\Anaconda3\\envs\\candy_env\\lib', 'C:\\Anaconda3\\envs\\candy_env', '', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages\\locket-0.2.1-py3.8.egg', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages\\win32', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages\\win32\\lib', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages\\Pythonwin', 'C:\\Anaconda3\\envs\\candy_env\\lib\\site-packages\\IPython\\extensions', 'D:\\tfourest\\.ipython', 'Z:\\Softs\\Python\\Global\\']
     
 
-# First steps with pycurves
+## First steps with pycurves
 
 
 *pycurves* is a python module that aim at make processing curves (typically quantities in function of time) more easy and straitforward. 
@@ -86,7 +86,7 @@ c.load('.//data//my_numpy_file.npy')
 
 ```
 
-## Some alternatives to generate curves
+### Some alternatives to generate curves
 
 Alternativelly, curves can be created in different ways. First, numpy files can be used instead of text files.
 
@@ -118,7 +118,7 @@ c1.plot()
 More advanced ways of generating curves will be shown in the section concerning the *pycurves.essai.py* module. 
 
 
-# Customizing pyplot graphs
+## Customizing pyplot graphs
 
 
 In the previous section, basic ways of opening graphics an ploting a single curve or two curves have been shown. 
@@ -158,7 +158,7 @@ c1.plot('or') # here it a matplotlib.pyplot key
 
 
 
-## Customizing a multiple curves graphical output 
+### Customizing a multiple curves graphical output 
 
 When processing curves, whether they are experimental, numerical or analytical, one always has to compare curves. 
 The *plotXcourbes* function provide a simple way to do it. Its main goal is to facillitate visualisation while processing, 
@@ -206,12 +206,12 @@ pyc.plotXcourbesN(list_of_curves_2_plot,list_of_pyplot_keys,bounds,xlabel,ylabel
 
 
 
-# Generating latex graphics
+## Generating latex graphics
 
 In the previous section, we saw ways to customize pyplot outputs. Another option is to generate latex (pgfplot) graphs from pycurves.Courbe instance. 
 So it will provide a direct pipeline from python to latex. This is especially interesting to generate high quality graphs for publications or technical reports. 
 
-## First latex graph 
+### First latex graph 
 
 The following code shows how to generate a curve (Courbe object) using a two columns text file and to plot it to write it on the disk. 
 Here the **Tom_standart_BW_curves** predefined style is used. 
@@ -270,7 +270,7 @@ IFrame(plot_fn, width=600, height=400)
 <p>Click to open the PDF file "./data/my_first_pgf_curve_.pdf" <a href="./data/my_first_pgf_curve_.pdf">example</a>.</p>
 
 
-## Customizing a multiple curves latex graph 
+### Customizing a multiple curves latex graph 
 
 The pgfplot outputs are designed to be versatile, so it can be heavily customised. In this section rather than using a predifined style, we will define a new one.
 
@@ -356,7 +356,7 @@ IFrame(plot_fn, width=600, height=400)
 
 
 
-## Some usefull options 
+### Some usefull options 
 
 If one wants to only plot the marks with no line for all curves the following command can be used. 
 
@@ -429,7 +429,7 @@ IFrame(plot_fn, width=600, height=400)
 
 **_NOTE:_** If one want to customise the repeat frequency, the **automatic_repeat** should be put to False and the pgfplot **mark repeat** command shoud be use in the **addplot** attribute.
 
-## More advanced pgfplot graphs 
+### More advanced pgfplot graphs 
 
 There is some possibility of doing graphs with several Y axes. If you want to use it you can ask me, I will document it. The following is an exemple of such plot.
 
@@ -441,11 +441,11 @@ There is some possibility of doing graphs with several Y axes. If you want to us
 TBD
 ```
 
-# Dealing with test results
+## Dealing with test results
 
 Generally when processing test results one deal with several curves. The pycurves.essai module provide a class to simplify some operation.
 
-## Creating an Essai instance
+### Creating an Essai instance
 
 This module rely mainly on the use of the **pycurves.essai.Essai** object, which is bassically a dictionary with added methods. This dictionnary is designed to contain mainly **pycurves.Courbe** instances, but it can also contain anything. 
 
@@ -501,7 +501,7 @@ E01.plot()
     
 
 
-## Using the Essai instance
+### Using the Essai instance
 
 The Essai object enables to cut all curves at the same time on the same criterion and to resample all curves at the same time.
 
@@ -550,7 +550,7 @@ for courbe in E01.courbes():
     J_Utile (um/m)
     
 
-## When there is more than one test
+### When there is more than one test
 
 When there is more than one tests, the object pycurves.campagne.Campagne can be used. It is also a dictionnary added methods. 
 For instance the following exemple shows how to open two test, automatically generate labels and plotting the two load signals recorded during the tests.
@@ -576,11 +576,11 @@ pyc.plotXcourbes([C['E01']['Force (N)'],C['E02']['Force (N)']])
 
 
 
-# Using Frequency filters
+## Using Frequency filters
 
 In this section we will look at how to use frequency filters on pycurves.Courbe instance.
 
-## How to visualise a fft
+### How to visualise a fft
 
 First, the next code shows how to compute the Fast Fourrier Transfer (FFT) of a curve and to plot it for viualisation.
 
@@ -631,7 +631,7 @@ pyc.plotXcourbes([magnitude,magnitude_zp],['b','g--'])
     
 
 
-## Applying a filter
+### Applying a filter
 
 The following exemple shows how to apply a frequency filter to a curve.
 
@@ -657,12 +657,12 @@ pyc.plotXcourbes([c,c_filt,c_filt2],['b--','g-.','r:'])
 
 
 
-# Smoothing curves and differentiation
+## Smoothing curves and differentiation
 
 
 In this section we will look at how to smooth curves and differentiate curves using convolutions or splines. 
 
-## Using convolutions
+### Using convolutions
 
 First, we will generate a reference data and its exact derivative as follow.
 
@@ -744,7 +744,7 @@ pyc.plotXcourbes([diff_ref,diff_gradient,diff_holoborodko],['b','g-','k-.'])
     
 ![output_66_0](https://user-images.githubusercontent.com/68946959/214614888-b4e527c5-2666-4c33-8f03-a069d7805ef2.png)
     
-
+### Fitting splines
 
 There is also a wrapper to fit spline onto curves. The following exemple shows how to do it for several values of the smoothing factor **N**. 
 The higher the value of N the higher the smoothing.
@@ -788,11 +788,11 @@ pyc.plotXcourbes([diff_ref,diff_spline],['b','g-'])
 
 
 
-# Some other functions
+## Some other functions
 
 In this section we will look at some other useful fuctions contained in the pycurves package.
 
-## Generating a time for camera data
+### Generating a time for camera data
 
 In the following exemple we imagine that we want to compare something that has been measured by a camera, the average strain on an area for instance with other quantites that have been measured using an acquisition system such as the load.
 To compare them, we will need the time at which all images have been taken. The following exemple shows how to generate such time.  
@@ -823,7 +823,7 @@ A.plot('o')
 
 
 
-## What to do when the x of the curves are not the same
+### What to do when the x of the curves are not the same
 
 Sometime one would like to perform operation on quantities that have not been measured at the same times or at the same frequency. Typically DIC results and load measurement.
 
@@ -901,7 +901,7 @@ C.plot()
  
 
 
-# Detecting peaks
+### Detecting peaks
 
 Here is an exemple of how to detect peaks in a signal. First we build a signal with some peaks in it:
 
@@ -943,7 +943,7 @@ pyc.plotXcourbes([signal,peaks],['b','or'])
     
 
 
-## Extending curves
+### Extending curves
    
 Here is an exemple of how to extend a curve, that can be usefull in certain situations, for instance before differentiation, or smoothing.
 
@@ -981,7 +981,7 @@ pyc.plotXcourbes([signal,s_flat,s_gradient,s_line_mirror,s_point_mirror],['b','g
 
 
 
-## Detect non-linear threshold
+### Detect non-linear threshold
    
 Here is an exemple of how to detect the non-linear threshold of a curve using the method described in :
 
@@ -1031,7 +1031,7 @@ pyc.plotXcourbes([c1,c2,lim],['b','g','ro'])
     
 
 
-# Synchronising curves
+### Synchronising curves
 
 Sometime for physical reason a curves has some delay with respect to another one. Here is an exemple of automatic computation of the delay between two curves. 
 It would only work if the curves have similar shapes.
