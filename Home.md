@@ -247,6 +247,8 @@ IFrame(plot_fn, width=600, height=400)
 
 
 
+<img src="https://user-images.githubusercontent.com/68946959/214621054-f717ea63-fddd-46c8-a764-9bcac76dbdef.png" width="400">
+
 
 [my_first_pgf_curve_.pdf](https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf)
 ![my_first_pgf_curve_](https://user-images.githubusercontent.com/68946959/214621054-f717ea63-fddd-46c8-a764-9bcac76dbdef.png {width=600px height=400px})
