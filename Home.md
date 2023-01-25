@@ -37,8 +37,9 @@ c = pyc.Courbe('.//data//C00_V3_03_Force.asc')
 c.plot()
 ```
 
+<div style="text-align: center;">
 ![output_3_0](https://user-images.githubusercontent.com/68946959/214627134-40196338-2715-42b8-8ed0-8a7a6c61549a.png)
-
+<div>
     
 
 
