@@ -817,7 +817,7 @@ C = A + B
     Z:\Softs\Python\Global\pycurves\courbe.py in __add__(self, A)
         772                 return C_temp
         773             else:
-    --> 774                 raise Exception("Sorry, no numbers below zero")
+    --> 774                 raise Exception("Addition between curves with different x is not possible")
         775 
         776                 # C_temp = Courbe()
     
