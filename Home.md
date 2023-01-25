@@ -37,9 +37,8 @@ c = pyc.Courbe('.//data//C00_V3_03_Force.asc')
 c.plot()
 ```
 
-![output_3_0](https://user-images.githubusercontent.com/68946959/214613579-049aec0b-8da5-4198-9fe7-201792442919.png)
+![output_3_0](https://user-images.githubusercontent.com/68946959/214627134-40196338-2715-42b8-8ed0-8a7a6c61549a.png)
 
-    
     
 
 
@@ -56,12 +55,7 @@ c.label = 'original curve'
 c1.label = '2*original curve'
 pyc.plotXcourbes([c,c1])
 ```
-
-
-    
-![output_5_0](https://user-images.githubusercontent.com/68946959/214613848-c4811919-e5a8-43c3-9244-aba7eff392ee.png)
-    
-
+![output_5_0](https://user-images.githubusercontent.com/68946959/214627232-dc81d550-9e8a-4ce3-a93d-8e759b535a8f.png]
 
 Once the processing is done it is generally useful to same the modified curves. The curves can be saved as text file or as numpy file.
 
@@ -109,10 +103,12 @@ c1.plot()
 
  
 
-![output_13_1](https://user-images.githubusercontent.com/68946959/214613946-8c4e168f-ca1e-4212-ba2c-9ab7ab6bf05f.png)
+
 
     
-    
+   
+![output_13_1](https://user-images.githubusercontent.com/68946959/214627389-998021df-d9af-422e-b7f3-4fb1238e7ee5.png)
+ 
 
 
 More advanced ways of generating curves will be shown in the section concerning the *pycurves.essai.py* module. 
@@ -151,11 +147,7 @@ c1.title = 'My very important graph'
 c1.plot('or') # here it a matplotlib.pyplot key
 ```
 
-
-   
-    
-![output_16_0](https://user-images.githubusercontent.com/68946959/214613994-6da9918e-b076-4e47-b26d-35705568ed76.png)
-
+![output_16_0](https://user-images.githubusercontent.com/68946959/214627520-228e7517-f549-4e22-a6f6-204145fae76b.png)
 
 
 ### Customizing a multiple curves graphical output 
@@ -186,8 +178,7 @@ pyc.plotXcourbes(list_of_curves_2_plot,list_of_pyplot_keys,bounds,xlabel,ylabel)
 ```
 
 
-    
-![output_18_0](https://user-images.githubusercontent.com/68946959/214614059-bc1bf6a1-7bf2-4943-b17d-2909748c195e.png)
+![output_18_0](https://user-images.githubusercontent.com/68946959/214627656-43f9d4b5-c5a3-4919-89f3-c2345d55a956.png)
 
 
 
@@ -201,8 +192,8 @@ This is particularlly usefull when trying to look at the same time at all quanti
 pyc.plotXcourbesN(list_of_curves_2_plot,list_of_pyplot_keys,bounds,xlabel,ylabel)
 ```
 
-    
-![output_20_0](https://user-images.githubusercontent.com/68946959/214614113-72170e83-91a4-4a6a-8de1-eff1b8663297.png)
+
+![output_20_0](https://user-images.githubusercontent.com/68946959/214627783-c5649b1c-3b64-466e-a1fa-9c0e6e37caff.png)
 
 
 
@@ -455,7 +446,8 @@ E01.plot()
 
 ```
  
-![output_46_1](https://user-images.githubusercontent.com/68946959/214614467-9e2d42f6-faaa-4f29-9432-8fb67545e0a3.png)
+
+![output_46_1](https://user-images.githubusercontent.com/68946959/214627962-d990870e-a7e6-4d14-8cc2-50c773733589.png)
 
 
     
@@ -488,7 +480,8 @@ pyc.plotXcourbesN(list2plot)
     760
     
 
-![output_48_1](https://user-images.githubusercontent.com/68946959/214614522-70547499-26ef-4c46-bff3-38c7fe3b55a8.png)
+
+![output_48_1](https://user-images.githubusercontent.com/68946959/214628036-96105842-ef47-4174-a929-3d474edaea02.png)
 
     
 
@@ -530,9 +523,7 @@ pyc.plotXcourbes([C['E01']['Force (N)'],C['E02']['Force (N)']])
 
 ```
 
-
-    
-![output_52_0](https://user-images.githubusercontent.com/68946959/214614573-d1f11d2c-7e57-4036-aed2-51dd2b588262.png)
+![output_52_0](https://user-images.githubusercontent.com/68946959/214628125-2fd7c766-8150-467f-9a38-ac5f13635f0b.png)
 
 
 
@@ -561,10 +552,10 @@ magnitude.plot()
 phase.plot()
 ```
 
-    
-![output_54_0](https://user-images.githubusercontent.com/68946959/214614638-d185e280-3668-469d-b01c-53ecf5179c1b.png)
+![output_54_0](https://user-images.githubusercontent.com/68946959/214628206-205cf92e-7bf4-4cff-8599-6e3af86bd13c.png)
 
-![output_54_1](https://user-images.githubusercontent.com/68946959/214614658-7a9861ef-e2d5-4ca5-b3c8-328b0f31c5e5.png)
+![output_54_1](https://user-images.githubusercontent.com/68946959/214628232-03ab4ee5-0aa0-41ad-89e2-ae2eedd335e8.png)
+
 
 
     
@@ -584,8 +575,7 @@ pyc.plotXcourbes([magnitude,magnitude_zp],['b','g--'])
 ```
 
 
-    
-![output_56_0](https://user-images.githubusercontent.com/68946959/214614713-aff8315c-3ded-4c48-a601-fc9871710802.png)
+![output_56_0](https://user-images.githubusercontent.com/68946959/214628381-59019fb9-4903-4001-a2ae-3f67df981825.png)
 
 
     
@@ -613,8 +603,7 @@ pyc.plotXcourbes([c,c_filt,c_filt2],['b--','g-.','r:'])
 ```
 
     
-![output_58_0](https://user-images.githubusercontent.com/68946959/214614761-fbe84e5b-51bc-4d1f-b2fd-0c641b5b287c.png)
-
+![output_58_0](https://user-images.githubusercontent.com/68946959/214628451-d9bb31c5-afbd-446a-b743-4e10c6fc3c18.png)
 
 
 ## Smoothing curves and differentiation
@@ -678,9 +667,7 @@ pyc.plotXcourbes([ref,signal,signal_H_10,signal_MM_10,signal_G_10],['b','g-','b-
 
 ```
 
-![output_64_0](https://user-images.githubusercontent.com/68946959/214614860-ecd5fea6-82d2-4277-90b3-6b5224e8ab9c.png)
-
-    
+![output_64_0](https://user-images.githubusercontent.com/68946959/214628519-5fc8a36d-7155-4339-be94-de57a3623ce3.png)
 
     
 
@@ -700,9 +687,8 @@ diff_holoborodko.label = 'diff_holoborodko'
 pyc.plotXcourbes([diff_ref,diff_gradient,diff_holoborodko],['b','g-','k-.'])
 ```
 
+![output_66_0](https://user-images.githubusercontent.com/68946959/214628608-df76e543-bb77-4026-9f66-c0a172c2cf35.png)
 
-    
-![output_66_0](https://user-images.githubusercontent.com/68946959/214614888-b4e527c5-2666-4c33-8f03-a069d7805ef2.png)
     
 ### Fitting splines
 
@@ -726,9 +712,9 @@ pyc.plotXcourbes([ref,signal,signal_spline_10,signal_spline_20 ,signal_spline_50
 
 ```
 
-![output_68_0](https://user-images.githubusercontent.com/68946959/214614931-cbf4e2bb-ee15-44f8-a60e-995fe6a93d00.png)
 
-    
+![output_68_0](https://user-images.githubusercontent.com/68946959/214628705-04706c21-dc52-4fb3-93e1-b00424231b35.png)
+
 
 
 It is also possible to directly differentiate using splines, however in this case the smoothing factor is particularly difficult to chose. 
@@ -742,11 +728,7 @@ diff_spline.label = 'diff_spline_SF_1e5'
 pyc.plotXcourbes([diff_ref,diff_spline],['b','g-'])
 
 ```
-
-    
-![output_70_0](https://user-images.githubusercontent.com/68946959/214614973-1c22d400-8df2-4c67-9e6b-8fff31e52ebf.png)
-
-
+![output_70_0](https://user-images.githubusercontent.com/68946959/214628781-9aa487f0-c49c-4dd4-944e-f6370a67916d.png)
 
 ## Some other functions
 
@@ -779,7 +761,7 @@ A.y = np.zeros_like(A.x)
 A.plot('o')
 ```
     
-![output_72_1](https://user-images.githubusercontent.com/68946959/214615042-273f387f-de08-497e-8586-bb7cca7fab72.png)
+![output_72_1](https://user-images.githubusercontent.com/68946959/214628853-8924c40a-19e7-463f-808c-78a41a4904c1.png)
 
 
 
@@ -809,11 +791,7 @@ B.label = 'B'
 pyc.plotXcourbes([A,B])
 ```
 
-
-    
-
-    
-![output_74_0](https://user-images.githubusercontent.com/68946959/214615096-fc635dc3-a0f1-4b5e-9e9f-880f1fd457d9.png)
+![output_74_0](https://user-images.githubusercontent.com/68946959/214628984-b1e8a259-52ea-4187-998c-9f2c1dd67ba6.png)
 
 
 
@@ -853,13 +831,9 @@ C = A+B
 C.plot()
 ```
 
-    No handles with labels found to put in legend.
+
     
-
-   
-![output_77_1](https://user-images.githubusercontent.com/68946959/214615143-ede8ad39-7eab-490e-a735-516c3c0c32e0.png)
- 
-
+![output_77_1](https://user-images.githubusercontent.com/68946959/214629041-7cbace2b-1979-4d6d-b618-25c34ee31ed2.png)
 
 ### Detecting peaks
 
@@ -898,7 +872,7 @@ pyc.plotXcourbes([signal,peaks],['b','or'])
 
 ```
 
-![output_81_0](https://user-images.githubusercontent.com/68946959/214615198-af2fe8fe-c873-4a38-9bbc-e303142763e1.png)
+![output_81_0](https://user-images.githubusercontent.com/68946959/214629138-a3648e0d-4d7f-48a9-9bff-7bee814cb9ca.png)
 
     
 
@@ -935,10 +909,7 @@ pyc.plotXcourbes([signal,s_flat,s_gradient,s_line_mirror,s_point_mirror],['b','g
 
 ```
 
-
-    
-![output_83_0](https://user-images.githubusercontent.com/68946959/214615248-b3fbb6f2-0da9-4fea-b533-fe20bd7e967c.png)
-
+![output_83_0](https://user-images.githubusercontent.com/68946959/214629207-f20fdb8f-f1d2-42f0-a372-e18eead77480.png)
 
 
 ### Detect non-linear threshold
@@ -986,9 +957,11 @@ pyc.plotXcourbes([c1,c2,lim],['b','g','ro'])
 
 ```
 
-![output_87_0](https://user-images.githubusercontent.com/68946959/214615279-51122865-40bf-41a9-9d78-d7e5dcca64ec.png)
 
-    
+![output_87_0](https://user-images.githubusercontent.com/68946959/214629311-3247214c-864d-4e04-9028-4ad4cd730914.png)
+
+
+
 
 
 ### Synchronising curves
@@ -1017,12 +990,7 @@ delayed_s.label = 'delayed_s'
 
 pyc.plotXcourbes([signal,delayed_s])
 ```
-
-
-
-    
-![output_89_0](https://user-images.githubusercontent.com/68946959/214615324-cd2a0b6c-3883-41e7-8b43-314fa445c6e7.png)
-
+![output_89_0](https://user-images.githubusercontent.com/68946959/214629419-bfc9639d-9985-41e0-a6d1-394f1d7c6eb6.png)
 
 
 Then we can compute the delay:
