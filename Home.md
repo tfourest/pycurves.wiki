@@ -19,7 +19,7 @@ print(sys.path)
 *pycurves* is a python module that aim at make processing curves (typically quantities in function of time) more easy and straitforward. 
 It also aim at automating high quality output for publications and technical reports by enabling direct python and latex (pgfplot) outputs.
 
-There is several ways to get generate curves, this documentation section of the documentation will cover the basic ways of generating a curve and of ploting a curve or several curves.
+There is several ways to generate curves, this documentation section of the documentation will cover the basic ways of generating a curve and of ploting a curve or several curves.
 
 
 ## First exemple of use
@@ -37,9 +37,9 @@ c = pyc.Courbe('.//data//C00_V3_03_Force.asc')
 c.plot()
 ```
 
+![output_3_0](https://user-images.githubusercontent.com/68946959/214613579-049aec0b-8da5-4198-9fe7-201792442919.png)
 
     
-![png](output_3_0.png)
     
 
 
