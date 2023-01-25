@@ -250,9 +250,6 @@ IFrame(plot_fn, width=600, height=400)
 <img src="https://user-images.githubusercontent.com/68946959/214621054-f717ea63-fddd-46c8-a764-9bcac76dbdef.png" width="400">
 
 
-[my_first_pgf_curve_.pdf](https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf)
-![my_first_pgf_curve_](https://user-images.githubusercontent.com/68946959/214621054-f717ea63-fddd-46c8-a764-9bcac76dbdef.png {width=600px height=400px})
-
 
 
 ### Customizing a multiple curves latex graph 
@@ -326,10 +323,10 @@ IFrame(plot_fn, width=600, height=400)
 
 ```
 
+<img src="https://user-images.githubusercontent.com/68946959/214621264-4dd89ab9-6800-4167-b2a5-5c48a6b10874.png" width="400">
 
-![my_second_pgf_curve_](https://user-images.githubusercontent.com/68946959/214621264-4dd89ab9-6800-4167-b2a5-5c48a6b10874.png)
 
-<img src="[uploads/a10f4cdb548655af655a12bb574a2377/step_0000.png](https://user-images.githubusercontent.com/68946959/214621264-4dd89ab9-6800-4167-b2a5-5c48a6b10874.png)" alt="step_0000" width="600" height="400"> 
+
 
 
 ### Some usefull options 
@@ -354,14 +351,8 @@ IFrame(plot_fn, width=600, height=400)
 
 
 
+<img src="https://user-images.githubusercontent.com/68946959/214623255-ee7f4011-3dcc-49ca-abe7-7c9498c82720.png" width="400">
 
-<iframe
-    width="600"
-    height="400"
-    src="./data/my_third_pgf_curve_.pdf"
-    frameborder="0"
-    allowfullscreen
-></iframe>
 
 
 
@@ -389,16 +380,9 @@ IFrame(plot_fn, width=600, height=400)
 ```
 
 
+<img src="https://user-images.githubusercontent.com/68946959/214623443-5d1bba01-cdd1-43fc-beca-57691764bde8.png" width="400">
 
 
-
-<iframe
-    width="600"
-    height="400"
-    src="./data/my_fourth_pgf_curve_.pdf"
-    frameborder="0"
-    allowfullscreen
-></iframe>
 
 
 
