@@ -244,6 +244,22 @@ plot_fn = './data/my_first_pgf_curve_.pdf'
 IFrame(plot_fn, width=600, height=400)
 ```
 
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[25]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="kn">from</span> <span class="nn">IPython.display</span> <span class="kn">import</span> <span class="n">IFrame</span>
+<span class="n">plot_fn</span> <span class="o">=</span> <span class="s1">&#39;https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf&#39;</span>
+<span class="n">IFrame</span><span class="p">(</span><span class="n">plot_fn</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">600</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">400</span><span class="p">)</span>
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
 
 
 [my_first_pgf_curve_.pdf](https://github.com/tfourest/pycurves/files/10501213/my_first_pgf_curve_.pdf)
